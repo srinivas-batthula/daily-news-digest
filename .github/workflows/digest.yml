@@ -1,0 +1,50 @@
+name: Daily News Digest
+
+on:
+  workflow_dispatch:
+    inputs:
+      force_run:
+        description: "Bypass same-day duplicate check"
+        required: false
+        default: "false"
+  schedule:
+    # Native backup trigger at 02:15 UTC (07:45 AM IST)
+    - cron: "15 2 * * *"
+
+permissions:
+  contents: write  # Needed to commit updated state.json
+
+jobs:
+  run-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run news digest pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
+          FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
+        run: python main.py
+
+      - name: Commit updated state.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --staged --quiet || git commit -m "chore: update digest state [skip ci]"
+          git push

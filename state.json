@@ -1,4 +1,20 @@
 {
-  "last_sent_date": "",
-  "sent_urls": []
+  "last_sent_date": "2026-11-12",
+  "sent_urls": [
+    "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html",
+    "https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html",
+    "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
+    "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
+    "https://www.nytimes.com/2026/11/11/world/asia/china-us-nvidia.html",
+    "https://www.nytimes.com/2026/11/11/world/middleeast/nasser-hospital-gaza-strike-israel.html",
+    "https://www.nytimes.com/2026/11/10/world/europe/uk-us-army-arrest-espionage-russia.html",
+    "https://www.nytimes.com/2026/11/11/world/europe/spain-general-strike.html",
+    "https://www.nytimes.com/2026/11/11/world/europe/russian-ambassador-darchiev-dead.html",
+    "https://www.nytimes.com/2026/11/11/world/americas/trinidad-same-sex-ruling.html",
+    "https://www.ndtv.com/india-news/navi-mumbai-emerges-cleanest-city-in-india-bringing-indores-streak-to-an-end-12315325",
+    "https://www.ndtv.com/business-news/tata-group-succession-noel-tata-steps-down-after-16-years-who-is-new-tata-investment-chairman-bahram-vakil-12315328",
+    "https://www.ndtv.com/india-news/2-j-k-special-police-officers-who-had-gone-missing-on-duty-found-dead-12315244",
+    "https://www.ndtvprofit.com/markets/stock-market-today-live-updates-sensex-today-nifty-50-gold-rate-today-silver-price-crude-oil-prices-rupee-us-iran-war-12315295",
+    "https://www.ndtvprofit.com/markets/tata-power-gets-coal-led-q2-boost-motilal-oswal-remains-bullish-sees-22-percent-upside-check-target-price-12315282"
+  ]
 }
