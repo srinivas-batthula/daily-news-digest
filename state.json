@@ -1,4 +1,20 @@
 {
-  "last_sent_date": "",
-  "sent_urls": []
+  "last_sent_date": "2026-11-12",
+  "sent_urls": [
+    "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
+    "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html",
+    "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
+    "https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html",
+    "https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks",
+    "https://www.aljazeera.com/news/2026/11/12/iran-warns-of-expanded-retaliation-as-israel-reportedly-readies-to-attack",
+    "https://www.nytimes.com/2026/11/11/world/middleeast/nasser-hospital-gaza-strike-israel.html",
+    "https://www.cnbc.com/2026/11/11/canada-ambassador-trump-tariffs-investments.html",
+    "https://www.nytimes.com/2026/11/11/world/europe/spain-general-strike.html",
+    "https://www.ndtv.com/health/jab-by-jab-house-by-house-nigeria-slowly-rolls-out-malaria-vaccine-12315140",
+    "https://www.cnbc.com/2026/11/12/us-india-trade-tariffs-trump-modi.html",
+    "https://www.ndtv.com/education/telangana-to-adopt-10-2-education-system-from-2027-28-cm-revanth-reddy-12315388",
+    "https://www.thehindu.com/news/national/kolkata-sairang-express-train-accident-what-are-the-other-train-incidents/article71689071.ece",
+    "https://www.thehindu.com/news/national/karnataka/50-crore-bio-economy-mission-proposed-for-kalyana-karnataka/article71690149.ece",
+    "https://www.thehindu.com/news/national/jammu-and-kashmir/two-spos-go-missing-in-jks-kishtwar-massive-search-operation-launched/article71692139.ece"
+  ]
 }
