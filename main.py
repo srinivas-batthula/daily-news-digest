@@ -36,21 +36,24 @@ USER_AGENTS = [
     "Mozilla/5.0 (compatible; DailyDigestBot/1.0; +https://github.com/srinivas-batthula/daily-news-digest)"
 ]
 
-# Curated high-signal RSS feeds (Mix of Tech & General)
+# Curated high-signal tech RSS feeds
 RSS_FEEDS = [
     # Tech & Dev
     "https://hnrss.org/frontpage?points=100",
-    "https://feeds.feedburner.com/TheHackersNews",
+    "https://lobste.rs/rss",
     "https://dev.to/feed",
+    "https://github.blog/feed/",
+    # AI & ML
+    "https://huggingface.co/blog/feed.xml",
+    # DevOps & Sysadmin
+    "https://blog.cloudflare.com/rss/",
+    "https://kubernetes.io/feed.xml",
+    "https://www.theregister.com/headlines.atom",
+    # Cybersecurity
+    "https://feeds.feedburner.com/TheHackersNews",
     "https://www.bleepingcomputer.com/feed/",
-    # World & Global
-    "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-    "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-    "https://www.aljazeera.com/xml/rss/all.xml",
-    # India National & Policy
-    "https://www.thehindu.com/news/national/feeder/default.rss",
-    "https://feeds.feedburner.com/NDTV-LatestNews",
-    "https://indianexpress.com/section/india/feed/",
+    "https://krebsonsecurity.com/feed/",
+    "https://feeds.arstechnica.com/arstechnica/technology-lab",
 ]
 
 
@@ -68,20 +71,20 @@ class NewsItem(BaseModel):
 class DailyDigest(BaseModel):
     tech_top_5: list[NewsItem] = Field(
         description=(
-            "Top 5 most impactful technology, AI, software, or cybersecurity"
-            " stories"
+            "Top 5 most impactful software engineering, DevOps, cloud,"
+            " systems, or hardware stories"
         )
     )
-    general_top_5: list[NewsItem] = Field(
+    ai_top_5: list[NewsItem] = Field(
         description=(
-            "Top 5 most impactful global, macroeconomic, or international"
-            " policy stories"
+            "Top 5 most impactful artificial intelligence, machine learning,"
+            " and LLM engineering stories"
         )
     )
-    india_top_5: list[NewsItem] = Field(
+    security_top_5: list[NewsItem] = Field(
         description=(
-            "Top 5 most impactful national, economic, governance, or policy"
-            " stories specifically about India"
+            "Top 5 most impactful cybersecurity, vulnerability, breach,"
+            " and threat intelligence stories"
         )
     )
 
@@ -192,22 +195,22 @@ def fetch_recent_articles(sent_urls: set[str], hours: int = 24) -> list[dict]:
 def rank_articles_with_ai(articles: list[dict]) -> DailyDigest:
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
-    # Already balanced per-feed (max 10/feed across 10 feeds <= 100 items), sorted newest first
+    # Already balanced per-feed (max 10/feed across 10 feeds <= 130 items), sorted newest first
     candidates = sorted(
         articles, key=lambda x: x["published_utc"], reverse=True
     )[:120]
 
     prompt = f"""
-You are an executive news editor. Analyze the following {len(candidates)} news articles published in the past 24 hours.
+You are an executive technology news editor. Analyze the following {len(candidates)} tech articles published in the past 24 hours.
 
 Rules:
 1. Deduplicate stories covering the exact same event (pick the most authoritative source).
 2. Categorize strictly into (do not place the same story in multiple categories):
-   - tech_top_5: Major AI breakthroughs, software engineering, cybersecurity incidents, big tech moves, hardware/semiconductors.
-   - general_top_5: Major global geopolitics, international macroeconomic shifts, global scientific milestones.
-   - india_top_5: Major national policy, domestic economic developments, governance, and significant events specifically concerning India.
-3. Rank by real-world impact, urgency, and significance—ignore clickbait, minor product reviews, and celebrity gossip.
-4. Select EXACTLY 5 items for tech_top_5, EXACTLY 5 items for general_top_5, and EXACTLY 5 items for india_top_5 (or fewer only if fewer candidates exist).
+   - tech_top_5: Major software engineering, DevOps, cloud infrastructure, systems, open-source, big tech, or hardware/semiconductor stories.
+   - ai_top_5: Major AI breakthroughs, machine learning models, LLM tooling, and AI engineering developments.
+   - security_top_5: Major cybersecurity incidents, zero-days, CVEs, breaches, malware, and threat intelligence.
+3. Rank by real-world impact, technical depth, urgency, and significance—ignore clickbait, minor product reviews, and non-tech stories.
+4. Select EXACTLY 5 items for tech_top_5, EXACTLY 5 items for ai_top_5, and EXACTLY 5 items for security_top_5 (or fewer only if fewer candidates exist).
 5. Preserve the EXACT `url` from the input list. Do not invent or alter URLs.
 
 Candidate Articles:
@@ -264,9 +267,9 @@ def build_plain_text_email(
     ]
 
     sections = [
-        ("TOP 5 TECH & ENGINEERING", digest.tech_top_5),
-        ("TOP 5 GENERAL & WORLD", digest.general_top_5),
-        ("TOP 5 INDIA NEWS", digest.india_top_5),
+        ("TOP 5 SOFTWARE, DEVOPS & SYSTEMS", digest.tech_top_5),
+        ("TOP 5 AI & MACHINE LEARNING", digest.ai_top_5),
+        ("TOP 5 CYBERSECURITY", digest.security_top_5),
     ]
 
     for heading, items in sections:
@@ -314,9 +317,9 @@ def build_html_email(
         <h1 style="font-size: 22px; margin-bottom: 4px;">Daily Morning Briefing</h1>
         <p style="font-size: 13px; color: #6b7280; margin-top: 0;">{date_label} &bull; Curated from {total_scanned} stories in the past 24h</p>
         <hr style="border: none; border-top: 1px solid #d1d5db; margin: 20px 0;">
-        {render_section("Top 5 Tech & Engineering", digest.tech_top_5)}
-        {render_section("Top 5 General & World", digest.general_top_5)}
-        {render_section("Top 5 India News", digest.india_top_5)}
+        {render_section("Top 5 Software, DevOps & Systems", digest.tech_top_5)}
+        {render_section("Top 5 AI & Machine Learning", digest.ai_top_5)}
+        {render_section("Top 5 Cybersecurity", digest.security_top_5)}
         <hr style="border: none; border-top: 2px solid #d1d5db; margin: 20px 0;">
         <h2 style="color: #dc2626; font-size: 16px; margin-bottom: 4px;">Source by:</h2>
         <h3 style="color: #4b5563; font-size: 14px; margin-top: 0;">
@@ -396,11 +399,11 @@ def main() -> None:
         return filtered
 
     digest.tech_top_5 = filter_unique(digest.tech_top_5)
-    digest.general_top_5 = filter_unique(digest.general_top_5)
-    digest.india_top_5 = filter_unique(digest.india_top_5)
+    digest.ai_top_5 = filter_unique(digest.ai_top_5)
+    digest.security_top_5 = filter_unique(digest.security_top_5)
 
     # Enhancement 5: Post-LLM empty category guard before sending/updating state
-    if not (digest.tech_top_5 or digest.general_top_5 or digest.india_top_5):
+    if not (digest.tech_top_5 or digest.ai_top_5 or digest.security_top_5):
         raise RuntimeError(
             "AI returned zero valid URLs after validation. Aborting email send."
         )
@@ -408,7 +411,7 @@ def main() -> None:
     plain_text = build_plain_text_email(digest, today_ist, len(articles))
     html = build_html_email(digest, today_ist, len(articles))
     send_email(
-        f"Morning Briefing ({today_ist}): Top Tech, General & India",
+        f"Morning Tech Briefing ({today_ist}): Top Dev, AI & Security",
         plain_text,
         html,
     )
@@ -417,7 +420,7 @@ def main() -> None:
     # Update state with newly sent URLs
     new_urls = [
         i.url
-        for i in digest.tech_top_5 + digest.general_top_5 + digest.india_top_5
+        for i in digest.tech_top_5 + digest.ai_top_5 + digest.security_top_5
     ]
     state["last_sent_date"] = today_ist
     state["sent_urls"].extend(new_urls)
