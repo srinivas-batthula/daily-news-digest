@@ -7,9 +7,9 @@ on:
         description: "Bypass same-day duplicate check"
         required: false
         default: "false"
-  schedule:
-    # Native backup trigger at 02:15 UTC (07:45 AM IST)
-    - cron: "15 2 * * *"
+  # schedule:
+  #   # Native backup trigger at 02:15 UTC (07:45 AM IST)
+  #   - cron: "15 2 * * *"
 
 permissions:
   contents: write  # Needed to commit updated state.json
