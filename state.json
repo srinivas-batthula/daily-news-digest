@@ -1,4 +1,20 @@
 {
-  "last_sent_date": "",
-  "sent_urls": []
+  "last_sent_date": "2026-12-16",
+  "sent_urls": [
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
+    "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+    "https://blog.comma.ai/openpilot1.0",
+    "https://docs.fly.io/sprites/sprites-2/overview",
+    "https://github.com/rfgplk/fibmalloc",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+    "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+    "https://openintelligence.foundation/protect-open-models",
+    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+    "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer"
+  ]
 }
