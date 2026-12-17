@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-16",
+  "last_sent_date": "2026-12-17",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -15,6 +15,21 @@
     "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
     "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
     "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-    "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer"
+    "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+    "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+    "https://www.phoronix.com/news/X.Org-Server-26.1",
+    "https://arxiv.org/abs/2612.23814",
+    "https://blog.cloudflare.com/oidc-workers-bindings",
+    "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+    "https://dev.meta.ai/models/muse-ember",
+    "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+    "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+    "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
   ]
 }
