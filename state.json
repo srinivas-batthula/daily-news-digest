@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-17",
+  "last_sent_date": "2026-12-18",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -30,6 +30,21 @@
     "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
     "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
     "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
-    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+    "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling",
+    "https://go.dev/doc/go1.28",
+    "https://go.dev/blog/go-256ecc-pqc",
+    "https://mojolang.org/releases/v1.3.0",
+    "https://opencode.ai/changelog/v2.6.0",
+    "https://mistral.ai/news/mistral-5",
+    "https://www.anthropic.com/conjectures",
+    "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+    "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
+    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
   ]
 }
