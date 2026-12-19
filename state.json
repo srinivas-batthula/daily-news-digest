@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-18",
+  "last_sent_date": "2026-12-19",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -45,6 +45,21 @@
     "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
     "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
     "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
-    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "https://www.cockroachlabs.com/blog/source-code-protection",
+    "https://lwn.net/SubscriberLink/1113183/274435b7696666a2",
+    "https://blog.cloudflare.com/bgp-during-rpki-outage",
+    "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta",
+    "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+    "https://dev.meta.ai/models/muse-glimmer",
+    "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+    "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+    "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+    "https://github.com/V3sr/chonk.cpp",
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
   ]
 }
