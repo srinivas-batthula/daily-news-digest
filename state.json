@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-19",
+  "last_sent_date": "2026-12-20",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -60,6 +60,21 @@
     "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
     "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
     "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
-    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "https://linebender.org/blog/progress-since-fearless-simd-1-0",
+    "https://bernsteinbear.com/blog/lsra-datalog",
+    "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+    "https://dev.to/pavan_yn/github-actions-oidc-to-aws-deploy-without-access-keys-cam",
+    "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "https://twitter.com/mark_k/status/2134189805395120497",
+    "https://github.com/the-shop/mitnc",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "https://dev.to/plinthlabs/audio-links-and-podcast-feeds-to-srt-subtitles-diy-whisper-on-groq-vs-4-per-1000-minutes-with-1e82",
+    "https://dev.to/jun_yin_6302a0bd8ff9871c1/running-microsoft-qlib-on-python-312-windows-linux-community-data-mlflow-fix-and-first-f7k",
+    "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+    "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
   ]
 }
