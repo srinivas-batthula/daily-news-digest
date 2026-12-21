@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-20",
+  "last_sent_date": "2026-12-21",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -75,6 +75,21 @@
     "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
     "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
     "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+    "https://github.com/deepseek-ai/3fs",
+    "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby",
+    "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+    "https://luxir.org",
+    "https://dev.to/pavan_yn/transactional-outbox-pattern-explained-reliable-events-without-2pc-5coa",
+    "https://dev.to/huang_stephen/muse-glimmer-15-same-30b-size-6-points-to-31-and-1m-tokens-on-32gb-of-ram-4i6b",
+    "https://github.com/LEXUGE/robotic",
+    "https://dev.to/rachmatfebrianto/is-memory-bandwidth-limiting-generation-b3h",
+    "https://dev.to/metechtech/claude-api-vs-subscription-cost-the-arbitrage-anthropic-doesnt-advertise-20n7",
+    "https://dev.to/atajostudio/which-tasks-deserve-your-expensive-model-a-simple-tiering-rule-for-agents-36fk",
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector",
+    "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "https://words.filippo.io/yubikey-agent-pqc",
+    "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+    "https://www.petervijeh.com/projects/hacks-and-outages"
   ]
 }
