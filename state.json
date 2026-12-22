@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-21",
+  "last_sent_date": "2026-12-22",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -90,6 +90,21 @@
     "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "https://words.filippo.io/yubikey-agent-pqc",
     "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-    "https://www.petervijeh.com/projects/hacks-and-outages"
+    "https://www.petervijeh.com/projects/hacks-and-outages",
+    "https://dev.to/mango7777/pytorch-216-adds-mooncake-transport-tls-and-24x-faster-metal-attention-5hjo",
+    "https://blog.cloudflare.com/global-rate-limiting",
+    "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+    "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding",
+    "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
+    "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge",
+    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+    "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
+    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
   ]
 }
