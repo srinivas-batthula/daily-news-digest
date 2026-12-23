@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-22",
+  "last_sent_date": "2026-12-23",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -105,6 +105,21 @@
     "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
     "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
     "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
-    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha",
+    "https://blog.cloudflare.com/dos-protection-stun-turn",
+    "https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html",
+    "https://github.com/anomalyco/blood",
+    "https://dev.to/pavan_yn/terraform-s3-state-locking-without-dynamodb-migrate-to-uselockfile-3c2",
+    "https://mistral.ai/news/mistral-discovery",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+    "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "https://openrouter.ai/blog/announcements/verified-zdr",
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records",
+    "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials"
   ]
 }
