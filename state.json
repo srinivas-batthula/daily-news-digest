@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-23",
+  "last_sent_date": "2026-12-24",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -120,6 +120,21 @@
     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
     "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records",
     "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-    "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials"
+    "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+    "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits",
+    "https://blog.cloudflare.com/tepd-disaggregation",
+    "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+    "https://www.baseten.co/blog/inference-engineering-for-decision-models",
+    "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+    "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "https://dev.to/leandrocaladoapiglitch/your-agent-finished-the-task-it-hacked-your-system-to-do-it-verticalexploit-ok4",
+    "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+    "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
   ]
 }
