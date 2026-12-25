@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-24",
+  "last_sent_date": "2026-12-25",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -135,6 +135,21 @@
     "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
     "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
     "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+    "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+    "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+    "https://ziglang.org/devlog/2026",
+    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "https://dev.to/mango7777/fujitsu-kozuchi-photon-promises-10x-faster-transformer-llms-and-sovereign-orchestration-4ge9",
+    "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "https://dev.to/metechtech/inference-architecture-vs-model-selection-why-youre-fixing-the-wrong-thing-jdg",
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
   ]
 }
