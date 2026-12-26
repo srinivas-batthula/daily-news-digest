@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-25",
+  "last_sent_date": "2026-12-26",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -150,6 +150,21 @@
     "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
+    "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+    "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released",
+    "https://freenet.org/about/news/freenet-1-0",
+    "https://www.phoronix.com/news/Distrobox-2.0-Released",
+    "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2",
+    "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "https://docs.inference.coop",
+    "https://dev.to/scotthavird/what-1003-claude-code-sessions-cost-and-why-the-cache-read-rate-matters-more-than-the-price-tag-3kld",
+    "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
   ]
 }
