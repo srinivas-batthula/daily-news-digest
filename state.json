@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-26",
+  "last_sent_date": "2026-12-27",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -165,6 +165,21 @@
     "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
     "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
     "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "https://rysana.com/ftlc",
+    "https://namios.dev",
+    "https://dev.to/pavan_yn/kubernetes-requests-vs-limits-cpu-throttling-oomkilled-and-qos-4mb1",
+    "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "https://stevekrouse.com/fabric",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+    "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "https://dev.to/aitoolsdaily/testing-an-approval-first-ai-agent-workflow-lessons-from-heymint-and-claude-code-skills-397g",
+    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+    "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
   ]
 }
