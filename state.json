@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-27",
+  "last_sent_date": "2026-12-28",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -180,6 +180,21 @@
     "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
     "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
     "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "http://chunkofcoal.com/posts/gpu-json",
+    "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "https://assets.kad8.com/vistara_camera_ready.pdf",
+    "https://orlp.net/blog/spooky-false-sharing",
+    "https://fractalfir.github.io/generated_html/jazelle.html",
+    "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+    "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app",
+    "https://dev.to/fly00722/spatiotemporal-ai-agents-from-remote-sensing-recognition-to-disaster-chain-projection-3anf",
+    "https://dev.to/metechtech/ai-swarms-election-manipulation-how-dark-money-built-the-prototype-4pj",
+    "https://eprint.iacr.org/2026/3595",
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+    "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked",
+    "https://events.ccc.de/congress/2026/infos/startpage.html"
   ]
 }
