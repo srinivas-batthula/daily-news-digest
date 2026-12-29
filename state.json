@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-28",
+  "last_sent_date": "2026-12-29",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -195,6 +195,21 @@
     "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
     "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
     "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked",
-    "https://events.ccc.de/congress/2026/infos/startpage.html"
+    "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan",
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+    "https://www.openssh.org/releasenotes.html",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
+    "https://arxiv.org/abs/2612.17672",
+    "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "https://dev.to/metechtech/ai-infrastructure-architecture-is-splitting-into-three-incompatible-models-2g7p",
+    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+    "https://dev.to/pavan_yn/mcp-2026-07-28-explained-stateless-requests-mrtr-and-migration-i7e",
+    "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+    "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
   ]
 }
