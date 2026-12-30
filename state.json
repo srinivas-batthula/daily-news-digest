@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-29",
+  "last_sent_date": "2026-12-30",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -210,6 +210,20 @@
     "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
     "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
     "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
+    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
+    "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput",
+    "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach",
+    "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+    "https://dev.to/augustohassel/coding-got-cheap-knowing-how-to-build-got-expensive-16p9",
+    "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "https://dev.to/metechtech/ai-infrastructure-readiness-why-95-of-ai-pilots-never-reach-production-2edi",
+    "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+    "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks"
   ]
 }
