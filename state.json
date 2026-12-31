@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-30",
+  "last_sent_date": "2026-12-31",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -224,6 +224,21 @@
     "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
     "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
     "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks"
+    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
+    "https://ladybird.org/posts/windows-alpha",
+    "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
+    "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+    "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+    "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+    "https://www.jonathanlhuang.com/llms",
+    "https://github.com/xraymemory/shrooms.md",
+    "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "https://dev.to/hexsage/we-open-sourced-a-128-pillar-bazi-time-boundary-benchmark-dataset-mit-abe",
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+    "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "https://dev.to/metechtech/managed-agent-security-how-the-mythos-breach-exposed-the-industrys-weakest-link-36l0",
+    "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
   ]
 }
