@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-31",
+  "last_sent_date": "2027-01-01",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -239,6 +239,21 @@
     "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
     "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
     "https://dev.to/metechtech/managed-agent-security-how-the-mythos-breach-exposed-the-industrys-weakest-link-36l0",
-    "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+    "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions",
+    "https://orlp.net/blog/anchorsort",
+    "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025",
+    "https://dev.to/alpha08bnr/sblz4-replacing-base64lz4-on-tiny-iot-devices-using-350-bytes-of-ram-zero-allocation-c11-1jbk",
+    "https://river.ai/river-1-base",
+    "https://spacexsi.com/news/grok-5",
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+    "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
   ]
 }
