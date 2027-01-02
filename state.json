@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2027-01-01",
+  "last_sent_date": "2027-01-02",
   "sent_urls": [
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
     "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -254,6 +254,21 @@
     "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
     "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
     "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
-    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+    "https://news.ycombinator.com/item",
+    "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+    "https://arxiv.org/abs/2612.49265",
+    "https://ooopsie.dev",
+    "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+    "https://microsoft.github.io/TRELLIS.3",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+    "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+    "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
   ]
 }
